@@ -1,2 +1,3 @@
+EdVenture is a personalized upskilling platform that helps early-career professionals overcome choice overload by providing role-specific learning roadmaps, gamified 15-day skill challenges, and live industry projects. By combining curated resources, behavioral nudges, and real-world validation, it enables users to confidently decide what skill to learn next and build job-ready portfolios
 # EdVenture_MVP
 Developed EdVenture, an MVP platform that helps fresh graduates overcome choice overload by offering personalized roadmaps, 15-day gamified skill challenges, and curated resources—boosting confidence and employability
